@@ -1,0 +1,8 @@
+{
+  "name": "MindFlow - Multimodal Mental Health",
+  "description": "A holistic mental health companion featuring real-time voice therapy, mood detection via computer vision, and personalized reasoning-based wellness plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
